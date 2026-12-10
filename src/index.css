@@ -1,0 +1,190 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: var(--font-sans);
+    --font-sans: 'Be Vietnam Pro', 'Geist Variable', system-ui, -apple-system, sans-serif;
+    --font-crest: 'UnifrakturMaguntia', Georgia, serif;
+    --font-serif-editorial: 'Playfair Display', Georgia, serif;
+    --color-parish-crimson: var(--parish-crimson);
+    --color-parish-gold: var(--parish-gold);
+    --color-parish-gold-light: var(--parish-gold-light);
+    --color-parish-ivory: var(--parish-ivory);
+    --color-parish-sage: var(--parish-sage);
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/*
+ * Modern Slate Charcoal (#36384C) & Soft Warm Alabaster Palette (Light Mode)
+ */
+:root {
+    --parish-header-bg: #36384c;
+    --parish-nav-bg: #2a2c3d;
+    --parish-bar-bg: #36384c;
+
+    --parish-crimson: #36384c;
+    --parish-gold: #b59867;
+    --parish-gold-light: #e4d3b3;
+    --parish-ivory: #f1efea;
+    --parish-sage: #6e8366;
+
+    --background: oklch(0.968 0.004 85);
+    --foreground: oklch(0.24 0.02 275);
+    --card: oklch(0.99 0.003 85);
+    --card-foreground: oklch(0.24 0.02 275);
+    --popover: oklch(0.99 0.003 85);
+    --popover-foreground: oklch(0.24 0.02 275);
+
+    --primary: #36384c;
+    --primary-foreground: oklch(0.975 0.004 85);
+
+    --secondary: oklch(0.935 0.006 85);
+    --secondary-foreground: #36384c;
+    --muted: oklch(0.935 0.006 85);
+    --muted-foreground: oklch(0.47 0.024 275);
+    --accent: oklch(0.918 0.008 85);
+    --accent-foreground: oklch(0.28 0.025 275);
+
+    --destructive: oklch(0.53 0.12 24);
+    --border: oklch(0.89 0.007 85);
+    --input: oklch(0.89 0.007 85);
+    --ring: #36384c;
+
+    --chart-1: #36384c;
+    --chart-2: oklch(0.66 0.055 82);
+    --chart-3: #6e8366;
+    --chart-4: oklch(0.56 0.025 275);
+    --chart-5: oklch(0.38 0.03 275);
+
+    --radius: 0.625rem;
+    --sidebar: oklch(0.976 0.004 85);
+    --sidebar-foreground: oklch(0.24 0.02 275);
+    --sidebar-primary: #36384c;
+    --sidebar-primary-foreground: oklch(0.975 0.004 85);
+    --sidebar-accent: oklch(0.935 0.006 85);
+    --sidebar-accent-foreground: #36384c;
+    --sidebar-border: oklch(0.89 0.007 85);
+    --sidebar-ring: #36384c;
+}
+
+/*
+ * Deep Midnight Charcoal & Soft Warm Off-White Text (Dark Mode)
+ */
+.dark {
+    --parish-header-bg: #222432;
+    --parish-nav-bg: #191b26;
+    --parish-bar-bg: #2b2d3e;
+
+    --parish-crimson: #b8bdd8;
+    --parish-gold: #96805a;
+    --parish-gold-light: #decba6;
+    --parish-ivory: #252736;
+    --parish-sage: #82997b;
+
+    --background: oklch(0.205 0.018 275);
+    --foreground: oklch(0.93 0.006 85);
+    --card: oklch(0.245 0.022 275);
+    --card-foreground: oklch(0.93 0.006 85);
+    --popover: oklch(0.245 0.022 275);
+    --popover-foreground: oklch(0.93 0.006 85);
+
+    --primary: oklch(0.75 0.04 275);
+    --primary-foreground: oklch(0.205 0.018 275);
+
+    --secondary: oklch(0.29 0.022 275);
+    --secondary-foreground: oklch(0.91 0.006 85);
+    --muted: oklch(0.28 0.02 275);
+    --muted-foreground: oklch(0.72 0.016 275);
+    --accent: oklch(0.32 0.024 275);
+    --accent-foreground: oklch(0.93 0.006 85);
+
+    --destructive: oklch(0.62 0.11 26);
+    --border: oklch(0.93 0.006 85 / 12%);
+    --input: oklch(0.93 0.006 85 / 16%);
+    --ring: oklch(0.75 0.04 275);
+
+    --chart-1: oklch(0.75 0.04 275);
+    --chart-2: oklch(0.74 0.055 82);
+    --chart-3: #82997b;
+    --chart-4: oklch(0.58 0.03 275);
+    --chart-5: oklch(0.45 0.025 275);
+
+    --sidebar: oklch(0.225 0.02 275);
+    --sidebar-foreground: oklch(0.93 0.006 85);
+    --sidebar-primary: oklch(0.75 0.04 275);
+    --sidebar-primary-foreground: oklch(0.205 0.018 275);
+    --sidebar-accent: oklch(0.29 0.022 275);
+    --sidebar-accent-foreground: oklch(0.93 0.006 85);
+    --sidebar-border: oklch(1 0.012 75 / 12%);
+    --sidebar-ring: oklch(0.67 0.045 34);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans scroll-smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-crest {
+  font-family: var(--font-crest);
+}
+
+.font-editorial {
+  font-family: var(--font-serif-editorial);
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}

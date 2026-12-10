@@ -1,0 +1,101 @@
+{
+  "parish": {
+    "title": "SACRED HEART OF JESUS CHRIST PARISH",
+    "crestSub": "CARROLLTON, TX",
+    "diocese": "DIOCESE OF DALLAS",
+    "address": "2121 N. Denton Dr, Carrollton, TX 75006",
+    "phone": "972-446-3461",
+    "emergency": "425-212-7144",
+    "fax": "972-446-9551",
+    "email": "info@thanhtamdallas.org",
+    "pastorLabel": "Pastor",
+    "pastorName": "Fr. Anthony Nguyen Quoc Dung, C.Ss.R.",
+    "scriptureQuote": "“He shall sit upon His glorious throne, and shall divide them one from another”",
+    "scriptureRef": "(Mt 25, 31-46)"
+  },
+  "nav": {
+    "home": "Home",
+    "hoiDoan": "Associations",
+    "banNganh": "Ministries",
+    "lienLac": "Contact",
+    "donate": "Donate",
+    "facebook": "Parish Facebook",
+    "youtube": "YouTube",
+    "signIn": "Sign In",
+    "searchPlaceholder": "Search associations, ministries, Mass times, forms...",
+    "searchShort": "Search",
+    "menu": "Menu",
+    "massQuick": "Mass",
+    "ministriesQuick": "Ministries",
+    "giveQuick": "Donate",
+    "contactQuick": "Contact",
+    "viewAll": "View all"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "toggleLabel": "Toggle light or dark mode"
+  },
+  "sections": {
+    "dailyGospel": "Today's Gospel",
+    "saintsToday": "Saints of the Day",
+    "massSchedule": "Mass Schedule",
+    "sacraments": "Sacraments",
+    "parishOffice": "Parish Office",
+    "officePhoneLabel": "Phone",
+    "emergencyPhoneLabel": "Emergency",
+    "faxLabel": "Fax",
+    "parishCouncil": "Parish Council",
+    "cacKhoi": "Parish Divisions",
+    "caDoan": "Choirs",
+    "mauDon": "Forms",
+    "announcements": "Announcements",
+    "bulletin": "Parish Bulletin",
+    "parishNews": "Parish News & Photos",
+    "churchNews": "Church News",
+    "contributions": "Contribution Lists",
+    "marriageGuide": "Marriage Preparation Guidelines",
+    "divineMercy": "Divine Mercy Association",
+    "donateOnline": "Donate Online",
+    "campaigns": "Parish Programs"
+  },
+  "common": {
+    "language": "Language",
+    "readMore": "View",
+    "backHome": "Back to Home",
+    "contactPerson": "Contact",
+    "membersLabel": "Members",
+    "pendingContent": "Content will be updated.",
+    "phase2Title": "Phase 2",
+    "phase2Notice": "Member accounts, sign-in, and content editing will be added in the next phase.",
+    "callNow": "Call Office",
+    "emailOffice": "Send Email",
+    "directions": "Directions",
+    "openPdf": "Open Form (PDF)",
+    "downloadPdf": "Download PDF",
+    "showMore": "Show More",
+    "openBulletinPdf": "Open PDF"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Sacred Heart Parish Office",
+    "officeLabel": "Office",
+    "emergencyLabel": "Emergency",
+    "rectoryLabel": "Rectory",
+    "rectoryLine1": "1313 N. Newport Drive",
+    "rectoryLine2": "Carrollton, Texas 75006",
+    "mapTitle": "Map",
+    "openInMaps": "Open in Maps"
+  },
+  "footer": {
+    "copyright": "Sacred Heart of Jesus Christ Parish"
+  },
+  "contributions": {
+    "weeklyTotalLabel": "Total Contributed to the New Sanctuary Debt Reduction Program",
+    "fundProgressTitle": "Sanctuary Completion Fund",
+    "pledgedFamiliesLabel": "Families pledged $6,000 toward the New Sanctuary",
+    "completedFamiliesLabel": "Families completed their pledge",
+    "buildingFundHeading": "Church Building Fund Contribution List",
+    "previousWeeksLabel": "Previous Weeks"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "parish": {
+    "title": "GIÁO XỨ THÁNH TÂM CHÚA GIÊSU",
+    "crestSub": "CARROLLTON, TX",
+    "diocese": "GIÁO PHẬN DALLAS",
+    "address": "2121 N. Denton Dr, Carrollton, TX 75006",
+    "phone": "972-446-3461",
+    "emergency": "425-212-7144",
+    "fax": "972-446-9551",
+    "email": "info@thanhtamdallas.org",
+    "pastorLabel": "Cha Chính Xứ",
+    "pastorName": "Anthony Nguyễn Quốc Dũng, C.Ss.R.",
+    "scriptureQuote": "“Ngươi sẽ ngự trên ngai uy linh của Người, và sẽ phân chia họ ra”",
+    "scriptureRef": "(Mt 25, 31-46)"
+  },
+  "nav": {
+    "home": "Trang Nhà",
+    "hoiDoan": "Hội Đoàn",
+    "banNganh": "Ban Ngành",
+    "lienLac": "Liên Lạc",
+    "donate": "Dâng Hiến",
+    "facebook": "Facebook GX",
+    "youtube": "YouTube",
+    "signIn": "Đăng Nhập",
+    "searchPlaceholder": "Tìm kiếm hội đoàn, ban ngành, giờ lễ, mẫu đơn...",
+    "searchShort": "Tìm kiếm",
+    "menu": "Danh Mục",
+    "massQuick": "Giờ Lễ",
+    "ministriesQuick": "Ban Ngành",
+    "giveQuick": "Dâng Hiến",
+    "contactQuick": "Liên Lạc",
+    "viewAll": "Xem tất cả"
+  },
+  "theme": {
+    "light": "Sáng",
+    "dark": "Tối",
+    "toggleLabel": "Chuyển chế độ sáng tối"
+  },
+  "sections": {
+    "dailyGospel": "Tin Mừng Hôm Nay",
+    "saintsToday": "Thánh Trong Ngày",
+    "massSchedule": "Thánh Lễ",
+    "sacraments": "Các Bí Tích",
+    "parishOffice": "Văn Phòng Giáo Xứ",
+    "officePhoneLabel": "Điện thoại",
+    "emergencyPhoneLabel": "Khẩn Cấp",
+    "faxLabel": "Fax",
+    "parishCouncil": "Hội Đồng Giáo Xứ",
+    "cacKhoi": "Các Khối",
+    "caDoan": "Ca Đoàn",
+    "mauDon": "Mẫu Đơn",
+    "announcements": "Thông Báo",
+    "bulletin": "Bản Tin Mục Vụ",
+    "parishNews": "Tin Giáo Xứ - Hình Ảnh",
+    "churchNews": "Tin Giáo Hội",
+    "contributions": "Danh Sách Đóng Góp",
+    "marriageGuide": "Hướng Dẫn Thủ Tục Hôn Phối",
+    "divineMercy": "Hội Lòng Chúa Thương Xót",
+    "donateOnline": "Dâng Hiến Trực Tuyến",
+    "campaigns": "Chương Trình Giáo Xứ"
+  },
+  "common": {
+    "language": "Ngôn ngữ",
+    "readMore": "Xem",
+    "backHome": "Về Trang Nhà",
+    "contactPerson": "Liên hệ",
+    "membersLabel": "Thành Viên",
+    "pendingContent": "Nội dung sẽ được cập nhật.",
+    "phase2Title": "Giai đoạn 2",
+    "phase2Notice": "Hệ thống đăng nhập và chỉnh sửa nội dung sẽ được tích hợp ở giai đoạn tiếp theo.",
+    "callNow": "Gọi văn phòng",
+    "emailOffice": "Gửi email",
+    "directions": "Chỉ đường",
+    "openPdf": "Mở mẫu đơn (PDF)",
+    "downloadPdf": "Tải xuống PDF",
+    "showMore": "Xem thêm",
+    "openBulletinPdf": "Mở PDF"
+  },
+  "contact": {
+    "title": "Liên Lạc",
+    "subtitle": "Văn Phòng GXTT",
+    "officeLabel": "Văn Phòng",
+    "emergencyLabel": "Khẩn Cấp",
+    "rectoryLabel": "Nhà Xứ",
+    "rectoryLine1": "1313 N. Newport Drive",
+    "rectoryLine2": "Carrollton, Texas 75006",
+    "mapTitle": "Bản Đồ",
+    "openInMaps": "Mở trong Google Maps"
+  },
+  "footer": {
+    "copyright": "Giáo Xứ Thánh Tâm Chúa Giêsu"
+  },
+  "contributions": {
+    "weeklyTotalLabel": "Tổng số tiền đã đóng góp cho Chương Trình Trả Nợ Ngôi Thánh Đường Mới",
+    "fundProgressTitle": "Quỹ Hoàn Thành Ngôi Thánh Đường",
+    "pledgedFamiliesLabel": "Gia Đình đã hứa dâng cúng $6,000 trả nợ Tân Thánh Đường",
+    "completedFamiliesLabel": "Gia Đình đã Hoàn Thành dâng cúng",
+    "buildingFundHeading": "Danh Sách Đóng Góp Cho Chương Trình Quỹ Xây Dựng Nhà Thờ",
+    "previousWeeksLabel": "Các tuần trước"
+  }
+}
