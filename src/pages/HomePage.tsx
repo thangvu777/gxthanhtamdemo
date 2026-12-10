@@ -99,7 +99,13 @@ export function HomePage() {
     : dailyLinks.viFormattedDate;
 
   const getReadingExternalUrl = (readingId: string) => {
-    if (lang.startsWith("en") && readingId !== "reflection") {
+    if (lang.startsWith("en")) {
+      if (readingId === "reflection") {
+        return PARISH_EXTERNAL_LINKS.dailyReflectionEn;
+      }
+      if (readingId === "gospel") {
+        return `${dailyLinks.usccbEnUrl}#:~:text=Gospel`;
+      }
       return dailyLinks.usccbEnUrl;
     }
     if (readingId === "reading-1") return dailyLinks.baiDocUrl;

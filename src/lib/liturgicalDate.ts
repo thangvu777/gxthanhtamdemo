@@ -9,6 +9,8 @@ export const PARISH_EXTERNAL_LINKS = {
     "https://maps.google.com/?cid=14816204101808294273&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF",
   googleMapsEmbed:
     "https://maps.google.com/maps?q=2121+N+Denton+Dr,+Carrollton,+TX+75006&t=&z=15&ie=UTF8&iwloc=&output=embed",
+  dailyReflectionEn:
+    "https://catholic-daily-reflections.com/2026/12/09/entering-the-kingdom-of-heaven-2/",
 } as const;
 
 const VI_WEEKDAYS = [
@@ -31,6 +33,8 @@ export interface DynamicDailyLinks {
   saintPrimaryUrl: string;
   saintSecondaryUrl: string;
   usccbEnUrl: string;
+  lectioApiUrl: string;
+  liturgicalCalendarApiUrl: string;
 }
 
 export function getClientDailyLiturgicalLinks(date: Date = new Date()): DynamicDailyLinks {
@@ -59,11 +63,13 @@ export function getClientDailyLiturgicalLinks(date: Date = new Date()): DynamicD
     isoDate,
     viFormattedDate,
     enFormattedDate,
-    baiDocUrl: `http://thanhtam.dmhcg.org/PhungVu.aspx?ID=bd&Date=${isoDate}`,
-    phucAmUrl: `http://thanhtam.dmhcg.org/PhungVu.aspx?ID=pa&Date=${isoDate}`,
+    baiDocUrl: "https://kpv.vn/liturgy/mass-readings#:~:text=B%C3%A0i%20%C4%90%E1%BB%8Dc%20I",
+    phucAmUrl: "https://kpv.vn/liturgy/mass-readings#:~:text=Tin%20M%E1%BB%ABng",
     suyNiemUrl: `https://www.nguoitinhuu.org/suyniem/sn${snIndex}.html`,
     saintPrimaryUrl: `https://www.nguoitinhuu.org/saints/allsaints/${month}-${day}.html`,
     saintSecondaryUrl: `https://www.nguoitinhuu.org/saints/allsaints/${month}-${day}b.html`,
     usccbEnUrl: `https://bible.usccb.org/bible/readings/${mm}${dd}${yy}.cfm`,
+    lectioApiUrl: `https://lectio-api.org/api/v1/readings?date=${isoDate}&tradition=catholic&tz=America/Chicago`,
+    liturgicalCalendarApiUrl: `https://calapi.inadiutorium.cz/api/v0/en/calendars/default/${year}/${month}/${day}`,
   };
 }
