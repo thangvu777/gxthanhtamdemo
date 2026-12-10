@@ -32,9 +32,8 @@ export function ContactPage() {
       </Breadcrumb>
 
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 lg:items-start">
-        {/* Left: Parish Office & Rectory Contact Card (Matches Screenshot) */}
         <Card className="overflow-hidden pt-0 lg:col-span-4">
-          <CardHeader className="bg-[#2e6089] py-3 text-center text-white dark:bg-[#1b3c59]">
+          <CardHeader className="border-b-2 border-[#c4922b] bg-[#6a1525] py-3 text-center text-white">
             <CardTitle className="text-sm font-bold tracking-wider uppercase sm:text-base">
               {t("contact.title")}
             </CardTitle>
@@ -42,7 +41,7 @@ export function ContactPage() {
 
           <CardContent className="space-y-4 bg-[var(--parish-ivory)] px-5 py-6 text-center text-sm">
             <div className="space-y-1">
-              <h2 className="text-base font-bold text-foreground">{t("contact.subtitle")}</h2>
+              <h2 className="text-base font-bold text-primary">{t("contact.subtitle")}</h2>
               <p className="font-semibold text-foreground">{t("parish.pastorName")}</p>
             </div>
 
@@ -58,7 +57,7 @@ export function ContactPage() {
               </a>
               <a
                 href="tel:4252127144"
-                className="flex min-h-10 items-center justify-center gap-2 font-medium text-red-700 hover:underline dark:text-red-400"
+                className="flex min-h-10 items-center justify-center gap-2 font-medium text-[#8b1e2f] hover:underline"
               >
                 <ShieldAlert className="size-4 shrink-0" />
                 <span>
@@ -88,16 +87,15 @@ export function ContactPage() {
           </CardContent>
         </Card>
 
-        {/* Right: Embedded Google Maps Preview + Open in Maps */}
         <Card className="overflow-hidden pt-0 lg:col-span-8">
-          <CardHeader className="bg-[#2e6089] py-3 text-center text-white dark:bg-[#1b3c59]">
+          <CardHeader className="border-b-2 border-[#c4922b] bg-[#6a1525] py-3 text-center text-white">
             <CardTitle className="text-sm font-bold tracking-wider uppercase sm:text-base">
               {t("contact.mapTitle")}
             </CardTitle>
           </CardHeader>
 
           <CardContent className="space-y-4 p-3 sm:p-4">
-            <div className="flex flex-col justify-between gap-3 rounded-lg border border-border bg-muted/40 p-3 sm:flex-row sm:items-center">
+            <div className="flex flex-col justify-between gap-3 rounded-lg border border-border bg-[var(--parish-ivory)] p-3 sm:flex-row sm:items-center">
               <div className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 size-5 shrink-0 text-primary" />
                 <div>
@@ -106,7 +104,7 @@ export function ContactPage() {
                 </div>
               </div>
               <Button
-                className="min-h-11 gap-2 shrink-0"
+                className="min-h-11 shrink-0 gap-2"
                 render={
                   <a
                     href={PARISH_EXTERNAL_LINKS.googleMapsOpen}

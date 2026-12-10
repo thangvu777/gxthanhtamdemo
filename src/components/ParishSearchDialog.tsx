@@ -123,7 +123,7 @@ export function ParishSearchDialog({ open, onOpenChange }: ParishSearchDialogPro
 
           <CommandGroup heading={t("sections.campaigns")}>
             {CAMPAIGN_BANNERS.map((item) => (
-              <CommandItem key={item.slug} onSelect={() => go(`/chuong-trinh/${item.slug}`)}>
+              <CommandItem key={item.slug} onSelect={() => go("/#donate-online")}>
                 <HeartHandshake />
                 <span>{pickLang(item.title, i18n.language)}</span>
               </CommandItem>

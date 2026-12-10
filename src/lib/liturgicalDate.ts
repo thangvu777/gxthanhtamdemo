@@ -2,7 +2,7 @@ export const PARISH_EXTERNAL_LINKS = {
   facebook: "https://www.facebook.com/ThanhTamDallas",
   youtube: "https://www.youtube.com/channel/UCwXZhlYZMHoKjanH-gXlrQg",
   paypalCharity: "https://www.paypal.com/fundraiser/charity/1599412",
-  paypalDonateImage: "https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif",
+  paypalCapitalCampaign: "https://www.paypal.com/cgi-bin/webscr",
   googleMapsOpen:
     "https://maps.google.com/?cid=14816204101808294273&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF",
   googleMapsEmbed:

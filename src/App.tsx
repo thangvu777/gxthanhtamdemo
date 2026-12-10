@@ -8,7 +8,6 @@ import {
   MAU_DON_ITEMS,
   PARISH_COUNCIL_ITEMS,
 } from "@/data/groupsData";
-import { CampaignsPage } from "@/pages/CampaignsPage";
 import { ContactPage } from "@/pages/ContactPage";
 import { HomePage } from "@/pages/HomePage";
 import { NestedSectionPage } from "@/pages/NestedSectionPage";
@@ -87,8 +86,6 @@ export default function App() {
             }
           />
 
-          <Route path="chuong-trinh/:slug?" element={<CampaignsPage />} />
-          <Route path="donate" element={<CampaignsPage />} />
           <Route path="lien-lac" element={<ContactPage />} />
           <Route path="sign-in" element={<SignInPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />

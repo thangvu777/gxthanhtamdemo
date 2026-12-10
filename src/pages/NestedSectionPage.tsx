@@ -101,9 +101,9 @@ export function NestedSectionPage({
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 lg:items-start">
         <aside className="hidden lg:col-span-4 lg:block">
           <Card className="overflow-hidden pt-0">
-            <CardHeader className="bg-[#2e6089] px-4 py-3 text-white dark:bg-[#1b3c59]">
+            <CardHeader className="border-b-2 border-[#c4922b] bg-[#6a1525] px-4 py-3 text-white">
               <CardTitle className="flex items-center gap-2 text-xs font-bold tracking-wider uppercase">
-                <Users className="size-4" />
+                <Users className="size-4 text-[#f2d488]" />
                 <span>{pickLang(sectionTitle, lang)}</span>
               </CardTitle>
             </CardHeader>
@@ -116,7 +116,7 @@ export function NestedSectionPage({
                     variant={isActive ? "secondary" : "ghost"}
                     className={`min-h-11 h-auto justify-between px-3 py-2 text-left text-xs whitespace-normal ${
                       isActive
-                        ? "border-l-4 border-emerald-600 bg-emerald-50 font-bold text-emerald-800 hover:bg-emerald-100 dark:bg-emerald-950/60 dark:text-emerald-300 dark:hover:bg-emerald-950"
+                        ? "border-l-4 border-[#c4922b] bg-[var(--parish-ivory)] font-bold text-[#56101c] hover:bg-accent"
                         : "font-medium text-foreground hover:bg-muted"
                     }`}
                     render={<Link to={`${basePath}/${item.slug}`} />}
@@ -133,7 +133,7 @@ export function NestedSectionPage({
         {/* Active Nested Page Detail */}
         <section className="lg:col-span-8">
           <Card className="overflow-hidden pt-0">
-            <CardHeader className="bg-[#2e6089] py-3 text-center text-white dark:bg-[#1b3c59]">
+            <CardHeader className="border-b-2 border-[#c4922b] bg-[#6a1525] py-3 text-center text-white">
               <CardTitle className="text-base font-bold sm:text-lg">
                 {pickLang(activeItem.name, lang)}
               </CardTitle>

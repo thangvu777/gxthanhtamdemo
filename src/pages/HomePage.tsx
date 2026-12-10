@@ -71,9 +71,9 @@ function SectionBarHeader({
   icon?: React.ReactNode;
 }) {
   return (
-    <CardHeader className="bg-linear-to-r from-[#2e6089] to-[#3a75a6] px-4 py-2.5 text-white dark:from-[#1b3c59] dark:to-[#245075]">
+    <CardHeader className="border-b-2 border-[#c4922b] bg-linear-to-r from-[#6a1525] to-[#7d1b2d] px-4 py-2.5 text-white">
       <CardTitle className="flex items-center gap-2 text-xs font-bold tracking-wider uppercase sm:text-sm">
-        {icon}
+        <span className="text-[#f2d488]">{icon}</span>
         <span>{title}</span>
       </CardTitle>
     </CardHeader>
@@ -150,7 +150,7 @@ export function HomePage() {
           }
           className="block h-auto w-full object-cover"
         />
-        <div className="border-t border-amber-200/80 bg-[var(--parish-ivory)] px-4 py-3 text-center dark:border-amber-500/20">
+        <div className="border-t border-[#c4922b]/40 bg-[var(--parish-ivory)] px-4 py-3 text-center">
           <p className="font-editorial text-sm font-semibold italic text-[var(--parish-crimson)] sm:text-base">
             {t("parish.scriptureQuote")}{" "}
             <span className="not-italic text-xs font-bold sm:text-sm">
@@ -202,7 +202,7 @@ export function HomePage() {
                     <Button
                       key={saint.id}
                       variant="ghost"
-                      className="min-h-11 w-full justify-between rounded-md bg-[var(--parish-ivory)] px-2.5 text-left text-xs font-semibold hover:bg-amber-100/70 dark:hover:bg-amber-900/30"
+                      className="min-h-11 w-full justify-between rounded-md bg-[var(--parish-ivory)] px-2.5 text-left text-xs font-semibold hover:bg-accent"
                       render={<a href={saintUrl} target="_blank" rel="noreferrer" />}
                     >
                       <span>{pickLang(saint.name, lang)}</span>
@@ -293,7 +293,7 @@ export function HomePage() {
                 <Button
                   variant="outline"
                   size="sm"
-                  className="min-h-11 justify-start gap-2 border-red-200 text-xs text-red-700 hover:bg-red-50 dark:border-red-900/60 dark:text-red-400 dark:hover:bg-red-950/40"
+                  className="min-h-11 justify-start gap-2 border-[#6a1525]/30 text-xs text-primary hover:bg-secondary"
                   render={<a href="tel:4252127144" />}
                 >
                   <ShieldAlert className="size-3.5" />
@@ -371,10 +371,17 @@ export function HomePage() {
               {ANNOUNCEMENTS.map((item) => {
                 const bannerStyles =
                   item.highlightTone === "advent"
-                    ? "bg-linear-to-br from-[#2b090c] via-[#5e141a] to-[#1a1829] text-white border-amber-500/40"
+                    ? "border-[#c4922b]/70 bg-linear-to-br from-[#480c17] via-[#6a1525] to-[#320810] text-white"
                     : item.highlightTone === "pope"
-                      ? "bg-linear-to-br from-[#fff5f5] to-[#fef2f2] text-foreground border-red-200 dark:from-[#2a1216] dark:to-[#1f1215] dark:border-red-900/50"
-                      : "bg-linear-to-br from-[#eff6ff] to-[#fdf8ec] text-foreground border-emerald-200 dark:from-[#122233] dark:to-[#1c2836] dark:border-emerald-900/50";
+                      ? "border-[#c4922b]/40 bg-[var(--parish-ivory)] text-foreground"
+                      : "border-border bg-card text-foreground";
+
+                const badgeClass =
+                  item.highlightTone === "advent"
+                    ? "bg-[#e8c56e] text-[#3a0a13] hover:bg-[#e8c56e]"
+                    : item.highlightTone === "sacrament"
+                      ? "bg-[#2e5e46] text-white hover:bg-[#2e5e46]"
+                      : "";
 
                 return (
                   <Card key={item.id} className={`overflow-hidden border shadow-xs ${bannerStyles}`}>
@@ -382,18 +389,14 @@ export function HomePage() {
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <Badge
                           variant={item.highlightTone === "advent" ? "secondary" : "default"}
-                          className={
-                            item.highlightTone === "advent"
-                              ? "bg-[#f5c400] text-[#1d4464]"
-                              : ""
-                          }
+                          className={badgeClass}
                         >
                           {pickLang(item.tag, lang)}
                         </Badge>
                         <span
                           className={`text-[11px] font-semibold ${
                             item.highlightTone === "advent"
-                              ? "text-amber-200"
+                              ? "text-[#f2d488]"
                               : "text-muted-foreground"
                           }`}
                         >
@@ -558,24 +561,110 @@ export function HomePage() {
           </div>
         </div>
 
-        {/* RIGHT COLUMN: Donate Online & Parish Programs */}
+        {/* RIGHT COLUMN: Dual PayPal Donate Online & Parish Programs */}
         <aside className="order-3 space-y-4 lg:col-span-3">
-          {CAMPAIGN_BANNERS.map((campaign) => {
-            const cardTone =
-              campaign.theme === "paypal"
-                ? "border-amber-300 bg-linear-to-br from-[#fef9c3] via-white to-[#eff6ff] dark:border-amber-500/40 dark:from-[#2c2512] dark:via-[#182230] dark:to-[#132133]"
-                : campaign.theme === "christmas"
-                  ? "border-red-200 bg-linear-to-br from-[#fef2f2] via-white to-[#ecfdf5] dark:border-red-900/50 dark:from-[#2a1518] dark:via-[#182230] dark:to-[#122620]"
-                  : campaign.theme === "venue"
-                    ? "border-amber-300 bg-linear-to-br from-[#fffbeb] via-white to-[#fef3c7] dark:border-amber-500/40 dark:from-[#292313] dark:via-[#182230] dark:to-[#241e11]"
-                    : "border-border bg-card";
+          {/* DONATE ONLINE (Two Equally Prominent PayPal Options) */}
+          <Card id="donate-online" className="scroll-mt-20 overflow-hidden border-[#c4922b] pt-0">
+            <SectionBarHeader
+              title={t("sections.donateOnline")}
+              icon={<CreditCard className="size-4" />}
+            />
+            <CardContent className="grid gap-3 bg-[var(--parish-ivory)] pt-4">
+              {/* Option 1: PayPal Giving Fund (Charity) */}
+              <Button
+                variant="outline"
+                className="min-h-32 h-auto w-full flex-col items-stretch justify-between gap-3 rounded-xl border-[#c4922b]/70 bg-card p-4 text-left whitespace-normal shadow-xs hover:border-primary hover:bg-card hover:shadow-md"
+                render={
+                  <a
+                    href={PARISH_EXTERNAL_LINKS.paypalCharity}
+                    target="_blank"
+                    rel="noreferrer"
+                  />
+                }
+              >
+                <div className="flex items-start justify-between gap-2">
+                  <div className="flex size-9 items-center justify-center rounded-lg bg-[#2e5e46]/10 text-[#2e5e46]">
+                    <HeartHandshake className="size-4" />
+                  </div>
+                  <Badge variant="secondary" className="text-[10px] font-bold uppercase">
+                    {lang.startsWith("en") ? "Charity" : "Quỹ Từ Thiện"}
+                  </Badge>
+                </div>
+                <div className="space-y-0.5">
+                  <div className="text-sm font-bold text-primary">
+                    {lang.startsWith("en")
+                      ? "PayPal Giving Fund"
+                      : "Quỹ Từ Thiện PayPal"}
+                  </div>
+                  <div className="text-xs text-muted-foreground">
+                    {lang.startsWith("en")
+                      ? "Parish charitable giving"
+                      : "Đóng góp bác ái giáo xứ"}
+                  </div>
+                </div>
+                <div className="flex w-full items-center justify-center gap-1.5 rounded-lg bg-primary px-3 py-2 text-xs font-semibold text-primary-foreground">
+                  <CreditCard className="size-3.5 text-[#f2d488]" />
+                  <span>{lang.startsWith("en") ? "Donate via PayPal" : "Dâng Hiến Qua PayPal"}</span>
+                  <ExternalLink className="size-3.5 opacity-80" />
+                </div>
+              </Button>
+
+              {/* Option 2: Capital Campaign — Sacred Heart of Jesus Parish */}
+              <Button
+                variant="outline"
+                title="Capital Campaign"
+                className="min-h-32 h-auto w-full flex-col items-stretch justify-between gap-3 rounded-xl border-[#c4922b]/70 bg-card p-4 text-left whitespace-normal shadow-xs hover:border-primary hover:bg-card hover:shadow-md"
+                render={
+                  <a
+                    href={PARISH_EXTERNAL_LINKS.paypalCapitalCampaign}
+                    target="_blank"
+                    rel="noreferrer"
+                  />
+                }
+              >
+                <div className="flex items-start justify-between gap-2">
+                  <div className="flex size-9 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                    <Building2 className="size-4" />
+                  </div>
+                  <Badge className="bg-primary text-[10px] font-bold uppercase text-primary-foreground">
+                    {lang.startsWith("en") ? "Capital Campaign" : "Quỹ Xây Dựng"}
+                  </Badge>
+                </div>
+                <div className="space-y-0.5">
+                  <div className="text-sm font-bold text-primary">
+                    {lang.startsWith("en")
+                      ? "Sacred Heart of Jesus Parish"
+                      : "Giáo Xứ Thánh Tâm Chúa Giêsu"}
+                  </div>
+                  <div className="text-xs text-muted-foreground">
+                    {lang.startsWith("en")
+                      ? "Capital Campaign Fund"
+                      : "Quỹ Kiến Thiết Thánh Đường"}
+                  </div>
+                </div>
+                <div className="flex w-full items-center justify-center gap-1.5 rounded-lg border border-[#c4922b] bg-[#6a1525] px-3 py-2 text-xs font-semibold text-[#f2d488]">
+                  <CreditCard className="size-3.5" />
+                  <span>{lang.startsWith("en") ? "Donate via PayPal" : "Dâng Hiến Qua PayPal"}</span>
+                  <ExternalLink className="size-3.5 opacity-80" />
+                </div>
+              </Button>
+            </CardContent>
+          </Card>
+
+          {CAMPAIGN_BANNERS.filter((c) => c.theme !== "paypal").map((campaign) => {
+            const linkedRoute =
+              campaign.slug === "celebration-venue"
+                ? "/ban-nganh/ban-thue-muon-hoi-truong"
+                : campaign.slug === "parish-school"
+                  ? "/cac-khoi/khoi-giao-duc"
+                  : null;
 
             return (
               <Card
                 key={campaign.slug}
-                className={`overflow-hidden transition-shadow hover:shadow-md ${cardTone}`}
+                className="overflow-hidden border-border bg-card transition-shadow hover:shadow-md"
               >
-                <CardHeader className="pb-2">
+                <CardHeader className="pb-3">
                   <div className="flex items-center gap-2">
                     <div className="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary">
                       {getCampaignIcon(campaign.theme)}
@@ -590,31 +679,19 @@ export function HomePage() {
                     </CardDescription>
                   )}
                 </CardHeader>
-                <CardContent className="space-y-2.5">
-                  {campaign.theme === "paypal" && (
-                    <a
-                      href={PARISH_EXTERNAL_LINKS.paypalCharity}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="flex min-h-11 items-center justify-center rounded-lg border border-amber-300 bg-white p-2 shadow-2xs transition-transform hover:scale-[1.01]"
+                {linkedRoute && (
+                  <CardContent className="pt-0">
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      className="min-h-11 w-full justify-between text-xs font-semibold"
+                      render={<Link to={linkedRoute} />}
                     >
-                      <img
-                        src={PARISH_EXTERNAL_LINKS.paypalDonateImage}
-                        alt="Donate with PayPal"
-                        className="h-auto max-w-full"
-                      />
-                    </a>
-                  )}
-                  <Button
-                    variant={campaign.theme === "paypal" ? "default" : "outline"}
-                    size="sm"
-                    className="min-h-11 w-full justify-between text-xs font-semibold"
-                    render={<Link to={`/chuong-trinh/${campaign.slug}`} />}
-                  >
-                    <span>{t("common.readMore")}</span>
-                    <ChevronRight className="size-4" />
-                  </Button>
-                </CardContent>
+                      <span>{t("common.readMore")}</span>
+                      <ChevronRight className="size-4" />
+                    </Button>
+                  </CardContent>
+                )}
               </Card>
             );
           })}

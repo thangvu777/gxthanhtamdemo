@@ -10,8 +10,8 @@ This repository is a bilingual (English / Vietnamese) Single Page Application (S
    - Use `lucide-react` exclusively for UI icons.
 
 2. **Brand Consistency (`DESIGN.md`)**
-   - Always reference semantic CSS variables and `@theme` tokens (`bg-primary`, `text-primary-foreground`, `bg-accent`, `text-accent-foreground`, `bg-card`, `border-border`, `text-muted-foreground`) rather than hardcoded hex colors in components.
-   - Preserve Sacred Heart's identity: Cerulean Blue (`#2E6089`), Sacred Gold (`#F4C400`), Warm Liturgical Ivory (`#FDF8EC`), and the Carrollton parish emblem/header.
+   - Always reference semantic CSS variables and `@theme` tokens (`bg-primary`, `text-primary-foreground`, `bg-accent`, `text-accent-foreground`, `bg-card`, `border-border`, `text-muted-foreground`) rather than hardcoded arbitrary colors in components.
+   - Preserve Sacred Heart's distinctive Vietnamese Catholic identity: Sacred Heart Crimson (`#6E1423`), Deep Sanctuary Burgundy (`#490D17`), Antique Gold (`#C8962E`), Warm Limestone Parchment (`#F8F3E8`), and the Carrollton parish emblem.
 
 3. **iPhone & Android Mobile-First Discipline**
    - Every interactive tap target (buttons, nav links, accordion headers, pagination controls, language switchers) must be at least `44px` (`min-h-11` / `h-11` or equivalent touch padding).
