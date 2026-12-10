@@ -4,7 +4,7 @@ Bilingual (**Vietnamese / English**) Single Page Application for **Sacred Heart 
 
 ## Stack & Libraries
 - **React 19 + Vite 8 + TypeScript 7** (`react`, `react-dom`, `vite`)
-- **Tailwind CSS v4** (`@tailwindcss/vite`) with Sacred Heart brand tokens (`#2E6089` cerulean blue, `#1D4464` sanctuary navy, `#F5C400` gold, `#FDF8EC` liturgical ivory)
+- **Tailwind CSS v4** (`@tailwindcss/vite`) with Sacred Heart brand tokens (`#36384C` modern charcoal, `#2A2C3D` deep slate nav, `#B59867` champagne gold, `#F1EFEA` warm alabaster, `#6E8366` dusty sage, plus deep midnight-charcoal dark mode)
 - **`shadcn/ui` (`base-nova` / `@base-ui/react`)** — 22 prebuilt UI primitives in `src/components/ui/` (`Button`, `NavigationMenu`, `Sheet`, `Accordion`, `Card`, `Tabs`, `Table`, `Pagination`, `Dialog`, `Command`, `Breadcrumb`, `Select`, `ToggleGroup`, `Input`, `Textarea`, `Badge`, `Separator`, `ScrollArea`)
 - **Routing:** `react-router-dom` v7 with nested routes for every parish tab
 - **Bilingual i18n:** `i18next` + `react-i18next` (`src/i18n/locales/vi.json`, `src/i18n/locales/en.json`) with instant persistent `VI | EN` toggle (`localStorage`)

@@ -1,15 +1,15 @@
 # DESIGN.md — Sacred Heart of Jesus Christ Parish (Giáo Xứ Thánh Tâm Chúa Giêsu)
 
-## Brand Identity & Palette (Washed-Out Earth Tones — Light & Dark Modes)
+## Brand Identity & Palette (Modern Slate Charcoal & Soft Warm Alabaster — Light & Dark Modes)
 | Role | Light Mode | Dark Mode | Semantic Token | Usage |
 | :--- | :--- | :--- | :--- | :--- |
-| **Washed Terracotta-Umber (Primary)** | `#734842` / `#59413D` | `#CFA198` / `#2B2220` | `--primary` / `--parish-header-*` | Masthead, section headers, primary buttons, active nav indicators |
-| **Deep Umber / Warm Basalt** | `#453330` | `#1E1816` | `--parish-nav-bg` | Navigation bar, footer base |
-| **Weathered Ochre Gold** | `#B09464` / `#E2CFA8` | `#8C7752` / `#D8C49E` | `--parish-gold` / `--parish-gold-light` | Liturgical border accents, masthead typography, active sidebar stripe |
-| **Washed Sand / Warm Peat** | `#EFEAE0` | `#292421` | `--parish-ivory` | Scripture banner, contact panels, highlight surfaces |
-| **Dusty Sage** | `#586C5B` | `#7E9481` | `--parish-sage` | Subtle secondary accent echoing the Vietnam emblem in the parish seal |
-| **Travertine / Charcoal Basalt** | `#F6F4EF` | `#1B1917` | `--background` | Main SPA canvas |
-| **Plaster / Smoked Clay Card** | `#FCFBF8` | `#24211E` | `--card` | Content cards, directory panels, nested sub-page containers |
+| **Modern Slate Charcoal (Primary)** | `#36384C` | `#B8BDD8` / `#222432` | `--primary` / `--parish-header-*` | Masthead, section headers, primary buttons, active nav indicators |
+| **Deep Slate / Midnight Charcoal** | `#2A2C3D` | `#191B26` | `--parish-nav-bg` | Navigation bar, footer base |
+| **Champagne / Antique Gold** | `#B59867` / `#E4D3B3` | `#96805A` / `#DECBA6` | `--parish-gold` / `--parish-gold-light` | Liturgical border accents, masthead typography, active sidebar stripe |
+| **Warm Alabaster / Deep Slate** | `#F1EFEA` | `#252736` | `--parish-ivory` | Scripture banner, contact panels, highlight surfaces |
+| **Dusty Sage** | `#6E8366` | `#82997B` | `--parish-sage` | Subtle secondary accent echoing the Vietnam emblem in the parish seal |
+| **Soft Warm Alabaster / Midnight Canvas** | `oklch(0.968 0.004 85)` | `oklch(0.205 0.018 275)` | `--background` | Main SPA canvas |
+| **Warm White / Elevated Slate Card** | `oklch(0.99 0.003 85)` | `oklch(0.245 0.022 275)` | `--card` | Content cards, directory panels, nested sub-page containers |
 
 ## Typography
 - **Vietnamese & English UI Body:** `Be Vietnam Pro` (400–800) — full crisp Vietnamese diacritic rendering.
