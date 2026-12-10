@@ -8,28 +8,31 @@ export function ParishFooter() {
   const { t } = useTranslation();
 
   return (
-    <footer className="mt-10 border-t-2 border-[#c4922b] bg-linear-to-b from-[#6a1525] to-[#480c17] pb-20 text-stone-100 lg:pb-8">
+    <footer className="mt-10 border-t-2 border-[var(--parish-gold)] bg-[var(--parish-header-bg)] pb-20 text-stone-200 lg:pb-8">
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
         <div className="grid gap-6 md:grid-cols-3">
           <div>
-            <h2 className="font-editorial text-base font-bold text-[#f2d488]">
+            <h2 className="font-editorial text-base font-bold text-[var(--parish-gold-light)]">
               {t("footer.copyright")}
             </h2>
             <p className="mt-1 text-xs text-stone-300">{t("parish.diocese")}</p>
             <div className="mt-3 flex flex-col gap-1.5 text-xs text-stone-200">
               <span className="flex items-center gap-2">
-                <MapPin className="size-3.5 shrink-0 text-[#e8c56e]" />
+                <MapPin className="size-3.5 shrink-0 text-[var(--parish-gold-light)]" />
                 {t("parish.address")}
               </span>
-              <a href="tel:9724463461" className="flex items-center gap-2 hover:text-[#f2d488]">
-                <Phone className="size-3.5 shrink-0 text-[#e8c56e]" />
+              <a
+                href="tel:9724463461"
+                className="flex items-center gap-2 hover:text-[var(--parish-gold-light)]"
+              >
+                <Phone className="size-3.5 shrink-0 text-[var(--parish-gold-light)]" />
                 {t("parish.phone")}
               </a>
               <a
                 href={`mailto:${t("parish.email")}`}
-                className="flex items-center gap-2 hover:text-[#f2d488]"
+                className="flex items-center gap-2 hover:text-[var(--parish-gold-light)]"
               >
-                <Mail className="size-3.5 shrink-0 text-[#e8c56e]" />
+                <Mail className="size-3.5 shrink-0 text-[var(--parish-gold-light)]" />
                 {t("parish.email")}
               </a>
             </div>
@@ -37,30 +40,42 @@ export function ParishFooter() {
 
           <div className="grid grid-cols-2 gap-2 text-xs">
             <div className="flex flex-col gap-1.5">
-              <Link to="/" className="hover:text-[#f2d488]">
+              <Link to="/" className="hover:text-[var(--parish-gold-light)]">
                 {t("nav.home")}
               </Link>
-              <Link to="/hoi-doan" className="hover:text-[#f2d488]">
+              <Link to="/hoi-doan" className="hover:text-[var(--parish-gold-light)]">
                 {t("nav.hoiDoan")}
               </Link>
-              <Link to="/ban-nganh" className="hover:text-[#f2d488]">
+              <Link to="/ban-nganh" className="hover:text-[var(--parish-gold-light)]">
                 {t("nav.banNganh")}
               </Link>
-              <Link to="/parish-council/hoi-dong-muc-vu" className="hover:text-[#f2d488]">
+              <Link
+                to="/parish-council/hoi-dong-muc-vu"
+                className="hover:text-[var(--parish-gold-light)]"
+              >
                 {t("sections.parishCouncil")}
               </Link>
             </div>
             <div className="flex flex-col gap-1.5">
-              <Link to="/cac-khoi/khoi-phung-vu" className="hover:text-[#f2d488]">
+              <Link
+                to="/cac-khoi/khoi-phung-vu"
+                className="hover:text-[var(--parish-gold-light)]"
+              >
                 {t("sections.cacKhoi")}
               </Link>
-              <Link to="/ca-doan/ca-doan-phuc-sinh" className="hover:text-[#f2d488]">
+              <Link
+                to="/ca-doan/ca-doan-phuc-sinh"
+                className="hover:text-[var(--parish-gold-light)]"
+              >
                 {t("sections.caDoan")}
               </Link>
-              <Link to="/mau-don/don-gia-nhap-giao-xu" className="hover:text-[#f2d488]">
+              <Link
+                to="/mau-don/don-gia-nhap-giao-xu"
+                className="hover:text-[var(--parish-gold-light)]"
+              >
                 {t("sections.mauDon")}
               </Link>
-              <Link to="/lien-lac" className="hover:text-[#f2d488]">
+              <Link to="/lien-lac" className="hover:text-[var(--parish-gold-light)]">
                 {t("nav.lienLac")}
               </Link>
             </div>
@@ -71,7 +86,7 @@ export function ParishFooter() {
               href={PARISH_EXTERNAL_LINKS.facebook}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1 font-semibold text-[#f2d488] hover:underline"
+              className="inline-flex items-center gap-1 font-semibold text-[var(--parish-gold-light)] hover:underline"
             >
               <span>{t("nav.facebook")}</span>
               <ExternalLink className="size-3" />
@@ -80,7 +95,7 @@ export function ParishFooter() {
               href={PARISH_EXTERNAL_LINKS.youtube}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1 font-semibold text-[#f2d488] hover:underline"
+              className="inline-flex items-center gap-1 font-semibold text-[var(--parish-gold-light)] hover:underline"
             >
               <span>{t("nav.youtube")}</span>
               <ExternalLink className="size-3" />
@@ -89,7 +104,7 @@ export function ParishFooter() {
               href={PARISH_EXTERNAL_LINKS.paypalCharity}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1 font-semibold text-[#f2d488] hover:underline"
+              className="inline-flex items-center gap-1 font-semibold text-[var(--parish-gold-light)] hover:underline"
             >
               <span>{t("sections.donateOnline")}</span>
               <ExternalLink className="size-3" />

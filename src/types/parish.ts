@@ -11,12 +11,36 @@ export function pickLang(text: LocalizedText, lang: string): string {
 
 export interface ContactPerson {
   name: LocalizedText;
-  phone: string;
+  phone?: string;
+  coContacts?: { name: LocalizedText; phone?: string; separator?: LocalizedText }[];
 }
 
 export interface GroupPhoto {
   src: string;
   caption?: LocalizedText;
+}
+
+export interface DocumentSubsection {
+  heading: LocalizedText;
+  paragraphs?: LocalizedText[];
+  bullets?: LocalizedText[];
+  orderedItems?: LocalizedText[];
+}
+
+export interface DocumentContact {
+  name: LocalizedText;
+  phone: string;
+  email?: string;
+}
+
+export interface DocumentSection {
+  heading?: LocalizedText;
+  paragraphs?: LocalizedText[];
+  bullets?: LocalizedText[];
+  orderedItems?: LocalizedText[];
+  subsections?: DocumentSubsection[];
+  quote?: LocalizedText;
+  contacts?: DocumentContact[];
 }
 
 export interface NestedGroupItem {
@@ -30,8 +54,18 @@ export interface NestedGroupItem {
     | "mau-don";
   name: LocalizedText;
   contacts?: ContactPerson[];
+  members?: LocalizedText[];
+  showMembersLabel?: boolean;
   images?: GroupPhoto[];
   note?: LocalizedText;
+  closingNote?: LocalizedText;
+  documentTitle?: {
+    title: LocalizedText;
+    subtitle?: LocalizedText;
+  };
+  documentSections?: DocumentSection[];
+  externalLinks?: { label: LocalizedText; url: string }[];
+  pdfUrl?: string;
 }
 
 export interface MassScheduleGroup {
@@ -60,6 +94,7 @@ export interface AnnouncementItem {
   dateRange: LocalizedText;
   title: LocalizedText;
   subtitle?: LocalizedText;
+  image: string;
   highlightTone: "advent" | "pope" | "sacrament";
 }
 
@@ -74,12 +109,14 @@ export interface FeedPostItem {
     | "divine-mercy";
   title: LocalizedText;
   date: string;
+  url?: string;
 }
 
 export interface CampaignBannerItem {
   slug: string;
   title: LocalizedText;
   subtitle?: LocalizedText;
+  image?: string;
   theme:
     | "paypal"
     | "christmas"

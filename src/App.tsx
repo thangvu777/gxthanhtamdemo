@@ -8,9 +8,13 @@ import {
   MAU_DON_ITEMS,
   PARISH_COUNCIL_ITEMS,
 } from "@/data/groupsData";
+import { BulletinsPage } from "@/pages/BulletinsPage";
 import { ContactPage } from "@/pages/ContactPage";
+import { ContributionsPage } from "@/pages/ContributionsPage";
 import { HomePage } from "@/pages/HomePage";
 import { NestedSectionPage } from "@/pages/NestedSectionPage";
+import { ProgramDetailPage } from "@/pages/ProgramDetailPage";
+import { SchoolPage } from "@/pages/SchoolPage";
 import { SignInPage } from "@/pages/SignInPage";
 
 export default function App() {
@@ -86,6 +90,10 @@ export default function App() {
             }
           />
 
+          <Route path="ban-tin-muc-vu" element={<BulletinsPage />} />
+          <Route path="danh-sach-dong-gop/:slug?" element={<ContributionsPage />} />
+          <Route path="truong-giao-ly-viet-ngu" element={<SchoolPage />} />
+          <Route path="chuong-trinh/:slug" element={<ProgramDetailPage />} />
           <Route path="lien-lac" element={<ContactPage />} />
           <Route path="sign-in" element={<SignInPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />

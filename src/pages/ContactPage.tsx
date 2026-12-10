@@ -33,7 +33,7 @@ export function ContactPage() {
 
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 lg:items-start">
         <Card className="overflow-hidden pt-0 lg:col-span-4">
-          <CardHeader className="border-b-2 border-[#c4922b] bg-[#6a1525] py-3 text-center text-white">
+          <CardHeader className="border-b-2 border-[var(--parish-gold)] bg-[var(--parish-bar-bg)] py-3 text-center text-stone-100">
             <CardTitle className="text-sm font-bold tracking-wider uppercase sm:text-base">
               {t("contact.title")}
             </CardTitle>
@@ -42,7 +42,9 @@ export function ContactPage() {
           <CardContent className="space-y-4 bg-[var(--parish-ivory)] px-5 py-6 text-center text-sm">
             <div className="space-y-1">
               <h2 className="text-base font-bold text-primary">{t("contact.subtitle")}</h2>
-              <p className="font-semibold text-foreground">{t("parish.pastorName")}</p>
+              <p className="font-semibold text-foreground">
+                {t("parish.pastorLabel")}: {t("parish.pastorName")}
+              </p>
             </div>
 
             <div className="space-y-2 text-sm">
@@ -57,7 +59,7 @@ export function ContactPage() {
               </a>
               <a
                 href="tel:4252127144"
-                className="flex min-h-10 items-center justify-center gap-2 font-medium text-[#8b1e2f] hover:underline"
+                className="flex min-h-10 items-center justify-center gap-2 font-medium text-[var(--parish-crimson)] hover:underline"
               >
                 <ShieldAlert className="size-4 shrink-0" />
                 <span>
@@ -88,7 +90,7 @@ export function ContactPage() {
         </Card>
 
         <Card className="overflow-hidden pt-0 lg:col-span-8">
-          <CardHeader className="border-b-2 border-[#c4922b] bg-[#6a1525] py-3 text-center text-white">
+          <CardHeader className="border-b-2 border-[var(--parish-gold)] bg-[var(--parish-bar-bg)] py-3 text-center text-stone-100">
             <CardTitle className="text-sm font-bold tracking-wider uppercase sm:text-base">
               {t("contact.mapTitle")}
             </CardTitle>

@@ -70,6 +70,23 @@ export function ParishSearchDialog({ open, onOpenChange }: ParishSearchDialogPro
               <Calendar />
               <span>{t("sections.massSchedule")}</span>
             </CommandItem>
+            <CommandItem onSelect={() => go("/ban-tin-muc-vu")}>
+              <FileText />
+              <span>{t("sections.bulletin")}</span>
+            </CommandItem>
+            <CommandItem onSelect={() => go("/danh-sach-dong-gop")}>
+              <HeartHandshake />
+              <span>{t("sections.contributions")}</span>
+            </CommandItem>
+            <CommandItem onSelect={() => go("/truong-giao-ly-viet-ngu")}>
+              <FileText />
+              <span>
+                {pickLang(
+                  { vi: "Trường Giáo Lý & Việt Ngữ Thánh Tôma Thiện", en: "Saint Tôma Thiện GLVN School" },
+                  i18n.language
+                )}
+              </span>
+            </CommandItem>
             <CommandItem onSelect={() => go("/lien-lac")}>
               <Mail />
               <span>{t("nav.lienLac")}</span>
@@ -78,7 +95,10 @@ export function ParishSearchDialog({ open, onOpenChange }: ParishSearchDialogPro
 
           <CommandGroup heading={t("nav.hoiDoan")}>
             {HOI_DOAN_ITEMS.map((item) => (
-              <CommandItem key={item.slug} onSelect={() => go(`/hoi-doan/${item.slug}`)}>
+              <CommandItem
+                key={`${item.category}-${item.slug}`}
+                onSelect={() => go(`/hoi-doan/${item.slug}`)}
+              >
                 <Users />
                 <span>{pickLang(item.name, i18n.language)}</span>
               </CommandItem>
@@ -87,7 +107,10 @@ export function ParishSearchDialog({ open, onOpenChange }: ParishSearchDialogPro
 
           <CommandGroup heading={t("nav.banNganh")}>
             {BAN_NGANH_ITEMS.map((item) => (
-              <CommandItem key={item.slug} onSelect={() => go(`/ban-nganh/${item.slug}`)}>
+              <CommandItem
+                key={`${item.category}-${item.slug}`}
+                onSelect={() => go(`/ban-nganh/${item.slug}`)}
+              >
                 <HeartHandshake />
                 <span>{pickLang(item.name, i18n.language)}</span>
               </CommandItem>
@@ -96,7 +119,10 @@ export function ParishSearchDialog({ open, onOpenChange }: ParishSearchDialogPro
 
           <CommandGroup heading={t("sections.caDoan")}>
             {CA_DOAN_ITEMS.map((item) => (
-              <CommandItem key={item.slug} onSelect={() => go(`/ca-doan/${item.slug}`)}>
+              <CommandItem
+                key={`${item.category}-${item.slug}`}
+                onSelect={() => go(`/ca-doan/${item.slug}`)}
+              >
                 <Music />
                 <span>{pickLang(item.name, i18n.language)}</span>
               </CommandItem>
@@ -105,7 +131,10 @@ export function ParishSearchDialog({ open, onOpenChange }: ParishSearchDialogPro
 
           <CommandGroup heading={`${t("sections.parishCouncil")} & ${t("sections.cacKhoi")}`}>
             {[...PARISH_COUNCIL_ITEMS, ...CAC_KHOI_ITEMS].map((item) => (
-              <CommandItem key={item.slug} onSelect={() => go(`/${item.category}/${item.slug}`)}>
+              <CommandItem
+                key={`${item.category}-${item.slug}`}
+                onSelect={() => go(`/${item.category}/${item.slug}`)}
+              >
                 <Users />
                 <span>{pickLang(item.name, i18n.language)}</span>
               </CommandItem>

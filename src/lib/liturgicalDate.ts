@@ -3,6 +3,8 @@ export const PARISH_EXTERNAL_LINKS = {
   youtube: "https://www.youtube.com/channel/UCwXZhlYZMHoKjanH-gXlrQg",
   paypalCharity: "https://www.paypal.com/fundraiser/charity/1599412",
   paypalCapitalCampaign: "https://www.paypal.com/cgi-bin/webscr",
+  paypalCapitalCampaignButtonId: "RMQU594TE9GDQ",
+  stJosephHall: "https://stjosephhall.thanhtamdallas.org/",
   googleMapsOpen:
     "https://maps.google.com/?cid=14816204101808294273&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF",
   googleMapsEmbed:

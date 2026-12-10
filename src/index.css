@@ -60,12 +60,9 @@
  * Sun-washed travertine limestone, muted terracotta-umber, weathered ochre & dusty sage
  */
 :root {
-    --parish-header-from: #654b46;
-    --parish-header-via: #59413d;
-    --parish-header-to: #453330;
+    --parish-header-bg: #59413d;
     --parish-nav-bg: #453330;
-    --parish-bar-from: #5c4541;
-    --parish-bar-to: #6a514c;
+    --parish-bar-bg: #5c4541;
 
     --parish-crimson: #734842;
     --parish-gold: #b09464;
@@ -117,12 +114,9 @@
  * Warm charcoal basalt, smoked umber, weathered ochre & muted moss
  */
 .dark {
-    --parish-header-from: #332926;
-    --parish-header-via: #2b2220;
-    --parish-header-to: #211a18;
+    --parish-header-bg: #2b2220;
     --parish-nav-bg: #1e1816;
-    --parish-bar-from: #382d2a;
-    --parish-bar-to: #433633;
+    --parish-bar-bg: #362b28;
 
     --parish-crimson: #cfa198;
     --parish-gold: #8c7752;

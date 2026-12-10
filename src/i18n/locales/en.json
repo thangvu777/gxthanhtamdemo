@@ -4,14 +4,14 @@
     "crestSub": "CARROLLTON, TX",
     "diocese": "DIOCESE OF DALLAS",
     "address": "2121 N. Denton Dr, Carrollton, TX 75006",
-    "phone": "(972) 446-3461",
-    "emergency": "(425) 212-7144",
-    "fax": "(972) 446-9551",
+    "phone": "972-446-3461",
+    "emergency": "425-212-7144",
+    "fax": "972-446-9551",
     "email": "info@thanhtamdallas.org",
     "pastorLabel": "Pastor",
-    "pastorName": "Fr. Anthony Nguyen Quoc Dung, C.Ss.R",
+    "pastorName": "Fr. Anthony Nguyen Quoc Dung, C.Ss.R.",
     "scriptureQuote": "“He shall sit upon His glorious throne, and shall divide them one from another”",
-    "scriptureRef": "(Ps 21, 31-46)"
+    "scriptureRef": "(Mt 25, 31-46)"
   },
   "nav": {
     "home": "Home",
@@ -44,6 +44,7 @@
     "parishOffice": "Parish Office",
     "officePhoneLabel": "Phone",
     "emergencyPhoneLabel": "Emergency",
+    "faxLabel": "Fax",
     "parishCouncil": "Parish Council",
     "cacKhoi": "Parish Divisions",
     "caDoan": "Choirs",
@@ -63,12 +64,17 @@
     "readMore": "View",
     "backHome": "Back to Home",
     "contactPerson": "Contact",
+    "membersLabel": "Members",
     "pendingContent": "Content will be updated.",
     "phase2Title": "Phase 2",
     "phase2Notice": "Member accounts, sign-in, and content editing will be added in the next phase.",
     "callNow": "Call Office",
     "emailOffice": "Send Email",
-    "directions": "Directions"
+    "directions": "Directions",
+    "openPdf": "Open Form (PDF)",
+    "downloadPdf": "Download PDF",
+    "showMore": "Show More",
+    "openBulletinPdf": "Open PDF"
   },
   "contact": {
     "title": "Contact",
@@ -83,5 +89,13 @@
   },
   "footer": {
     "copyright": "Sacred Heart of Jesus Christ Parish"
+  },
+  "contributions": {
+    "weeklyTotalLabel": "Total Contributed to the New Sanctuary Debt Reduction Program",
+    "fundProgressTitle": "Sanctuary Completion Fund",
+    "pledgedFamiliesLabel": "Families pledged $6,000 toward the New Sanctuary",
+    "completedFamiliesLabel": "Families completed their pledge",
+    "buildingFundHeading": "Church Building Fund Contribution List",
+    "previousWeeksLabel": "Previous Weeks"
   }
 }

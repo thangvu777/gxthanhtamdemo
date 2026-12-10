@@ -11,8 +11,10 @@ import {
   LogIn,
   Mail,
   Menu,
+  Moon,
   Phone,
   Search,
+  Sun,
   Users,
   Video,
 } from "lucide-react";
@@ -41,6 +43,7 @@ import {
   PARISH_COUNCIL_ITEMS,
 } from "@/data/groupsData";
 import { PARISH_EXTERNAL_LINKS } from "@/lib/liturgicalDate";
+import { useThemeMode } from "@/lib/theme";
 import { pickLang } from "@/types/parish";
 
 interface ParishHeaderProps {
@@ -51,6 +54,7 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
   const { t, i18n } = useTranslation();
   const location = useLocation();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const { theme, toggleTheme } = useThemeMode();
 
   const currentLang = i18n.language.startsWith("en") ? "en" : "vi";
 
@@ -65,42 +69,63 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
     <header className="w-full shadow-sm">
       {/* Top Utility Bar */}
       <div className="border-b border-border bg-card/95 backdrop-blur supports-backdrop-filter:bg-card/90">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-1.5 sm:px-6">
-          <div className="flex items-center gap-1 sm:gap-2">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-1.5 px-2 py-1.5 sm:px-6">
+          <div className="flex items-center gap-0.5 sm:gap-2">
             <Button
               variant="ghost"
               size="sm"
-              className="min-h-10 gap-1.5 text-xs font-semibold text-primary sm:min-h-8"
+              className="min-h-10 gap-1 px-2 text-[11px] font-semibold text-primary sm:min-h-8 sm:gap-1.5 sm:px-2.5 sm:text-xs"
               render={<Link to="/" />}
             >
-              <Home className="size-3.5" />
+              <Home className="size-3.5 shrink-0" />
               <span>{t("nav.home")}</span>
             </Button>
             <Separator orientation="vertical" className="h-4" />
             <Button
               variant="ghost"
               size="sm"
-              className="min-h-10 gap-1.5 text-xs font-medium text-muted-foreground sm:min-h-8"
+              className="min-h-10 gap-1 px-2 text-[11px] font-medium text-muted-foreground sm:min-h-8 sm:gap-1.5 sm:px-2.5 sm:text-xs"
               render={<Link to="/sign-in" />}
             >
-              <LogIn className="size-3.5" />
+              <LogIn className="size-3.5 shrink-0" />
               <span>{t("nav.signIn")}</span>
             </Button>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1 sm:gap-2">
             <Button
               variant="outline"
               size="sm"
               onClick={onOpenSearch}
-              className="min-h-10 gap-2 text-xs text-muted-foreground sm:min-h-8"
+              className="min-h-10 gap-1.5 px-2 text-xs text-muted-foreground sm:min-h-8 sm:px-2.5"
               aria-label={t("nav.searchShort")}
             >
-              <Search className="size-3.5" />
+              <Search className="size-3.5 shrink-0" />
               <span className="hidden md:inline">{t("nav.searchShort")}</span>
               <Badge variant="secondary" className="hidden px-1.5 py-0 text-[10px] lg:inline-flex">
                 ⌘K
               </Badge>
+            </Button>
+
+            {/* Earth-Tone Light / Dark Toggle */}
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={toggleTheme}
+              aria-label={t("theme.toggleLabel")}
+              className="min-h-10 gap-1.5 px-2 text-xs text-muted-foreground sm:min-h-8 sm:px-2.5"
+            >
+              {theme === "dark" ? (
+                <>
+                  <Sun className="size-3.5 shrink-0 text-[var(--parish-gold-light)]" />
+                  <span className="hidden sm:inline">{t("theme.light")}</span>
+                </>
+              ) : (
+                <>
+                  <Moon className="size-3.5 shrink-0 text-primary" />
+                  <span className="hidden sm:inline">{t("theme.dark")}</span>
+                </>
+              )}
             </Button>
 
             {/* Single-Language Toggle */}
@@ -116,13 +141,13 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
               >
                 <ToggleGroupItem
                   value="vi"
-                  className="min-h-10 px-2.5 text-xs font-semibold data-[pressed]:bg-primary data-[pressed]:text-primary-foreground sm:min-h-8"
+                  className="min-h-10 px-2 text-[11px] font-semibold data-[pressed]:bg-primary data-[pressed]:text-primary-foreground sm:min-h-8 sm:px-2.5 sm:text-xs"
                 >
                   VI
                 </ToggleGroupItem>
                 <ToggleGroupItem
                   value="en"
-                  className="min-h-10 px-2.5 text-xs font-semibold data-[pressed]:bg-primary data-[pressed]:text-primary-foreground sm:min-h-8"
+                  className="min-h-10 px-2 text-[11px] font-semibold data-[pressed]:bg-primary data-[pressed]:text-primary-foreground sm:min-h-8 sm:px-2.5 sm:text-xs"
                 >
                   EN
                 </ToggleGroupItem>
@@ -132,34 +157,34 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
         </div>
       </div>
 
-      {/* Sacred Heart Crimson & Burnished Gold Masthead */}
-      <div className="bg-linear-to-b from-[#7a192a] via-[#6a1525] to-[#480c17] text-white">
+      {/* Solid Washed Earth-Tone Parish Masthead */}
+      <div className="bg-[var(--parish-header-bg)] text-stone-100">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-3 py-4 sm:flex-row sm:px-6 sm:py-5">
           <Link to="/" className="group flex items-center gap-3 sm:gap-4">
-            <ParishCrest className="size-16 shrink-0 shadow-md ring-2 ring-[#e8c56e]/60 transition-transform group-hover:scale-105 sm:size-20" />
+            <ParishCrest className="size-16 shrink-0 shadow-md ring-2 ring-[var(--parish-gold-light)]/50 transition-transform group-hover:scale-105 sm:size-20" />
             <div className="text-left">
-              <h1 className="font-editorial text-lg leading-tight font-bold tracking-wide text-[#f2d488] drop-shadow-xs sm:text-2xl lg:text-[26px]">
+              <h1 className="font-editorial text-lg leading-tight font-bold tracking-wide text-[var(--parish-gold-light)] drop-shadow-xs sm:text-2xl lg:text-[26px]">
                 {t("parish.title")}
               </h1>
               <div className="mt-1 flex items-center gap-2 text-[11px] font-semibold tracking-[0.2em] text-stone-200 uppercase">
-                <span className="h-px w-4 bg-[#e8c56e]/60" />
+                <span className="h-px w-4 bg-[var(--parish-gold-light)]/55" />
                 <span>{t("parish.crestSub")}</span>
-                <span className="h-px w-4 bg-[#e8c56e]/60" />
+                <span className="h-px w-4 bg-[var(--parish-gold-light)]/55" />
               </div>
             </div>
           </Link>
 
           <div className="text-center sm:text-right">
-            <p className="text-sm font-bold tracking-wider text-[#f2d488] sm:text-base">
+            <p className="text-sm font-bold tracking-wider text-[var(--parish-gold-light)] sm:text-base">
               {t("parish.diocese")}
             </p>
-            <p className="mt-0.5 text-xs text-stone-100 sm:text-sm">{t("parish.address")}</p>
+            <p className="mt-0.5 text-xs text-stone-200 sm:text-sm">{t("parish.address")}</p>
             <p className="mt-0.5 text-xs text-stone-300">{t("parish.phone")}</p>
           </div>
         </div>
 
-        {/* Sticky Primary Navigation Bar with Burnished Gold Accent Border */}
-        <div className="border-t border-[#c4922b]/50 bg-[#480c17]/95 backdrop-blur">
+        {/* Sticky Primary Navigation Bar */}
+        <div className="border-t border-[var(--parish-gold)]/45 bg-[var(--parish-nav-bg)]/95 backdrop-blur">
           <div className="mx-auto flex max-w-7xl items-center justify-between px-3 py-1.5 sm:px-6">
             {/* Desktop NavigationMenu */}
             <div className="hidden lg:flex lg:w-full lg:items-center lg:justify-between">
@@ -170,8 +195,8 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
                       render={<Link to="/" />}
                       className={`px-3 py-2 text-xs font-bold tracking-wider uppercase transition-colors ${
                         location.pathname === "/"
-                          ? "bg-white/12 text-[#f2d488]"
-                          : "text-stone-100 hover:bg-white/10 hover:text-[#f2d488]"
+                          ? "bg-white/12 text-[var(--parish-gold-light)]"
+                          : "text-stone-100 hover:bg-white/10 hover:text-[var(--parish-gold-light)]"
                       }`}
                     >
                       {t("nav.home")}
@@ -181,8 +206,8 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
                   {/* HỘI ĐOÀN Dropdown */}
                   <NavigationMenuItem>
                     <NavigationMenuTrigger
-                      className={`bg-transparent px-3 py-2 text-xs font-bold tracking-wider uppercase hover:bg-white/10 hover:text-[#f2d488] focus:bg-white/10 data-popup-open:bg-white/12 data-open:bg-white/12 ${
-                        location.pathname.startsWith("/hoi-doan") ? "text-[#f2d488]" : "text-stone-100"
+                      className={`bg-transparent px-3 py-2 text-xs font-bold tracking-wider uppercase hover:bg-white/10 hover:text-[var(--parish-gold-light)] focus:bg-white/10 data-popup-open:bg-white/12 data-open:bg-white/12 ${
+                        location.pathname.startsWith("/hoi-doan") ? "text-[var(--parish-gold-light)]" : "text-stone-100"
                       }`}
                     >
                       {t("nav.hoiDoan")}
@@ -217,8 +242,8 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
                   {/* BAN NGÀNH Mega-Dropdown */}
                   <NavigationMenuItem>
                     <NavigationMenuTrigger
-                      className={`bg-transparent px-3 py-2 text-xs font-bold tracking-wider uppercase hover:bg-white/10 hover:text-[#f2d488] focus:bg-white/10 data-popup-open:bg-white/12 data-open:bg-white/12 ${
-                        location.pathname.startsWith("/ban-nganh") ? "text-[#f2d488]" : "text-stone-100"
+                      className={`bg-transparent px-3 py-2 text-xs font-bold tracking-wider uppercase hover:bg-white/10 hover:text-[var(--parish-gold-light)] focus:bg-white/10 data-popup-open:bg-white/12 data-open:bg-white/12 ${
+                        location.pathname.startsWith("/ban-nganh") ? "text-[var(--parish-gold-light)]" : "text-stone-100"
                       }`}
                     >
                       {t("nav.banNganh")}
@@ -255,8 +280,8 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
                       render={<Link to="/lien-lac" />}
                       className={`px-3 py-2 text-xs font-bold tracking-wider uppercase transition-colors ${
                         location.pathname === "/lien-lac"
-                          ? "bg-white/12 text-[#f2d488]"
-                          : "text-stone-100 hover:bg-white/10 hover:text-[#f2d488]"
+                          ? "bg-white/12 text-[var(--parish-gold-light)]"
+                          : "text-stone-100 hover:bg-white/10 hover:text-[var(--parish-gold-light)]"
                       }`}
                     >
                       {t("nav.lienLac")}
@@ -269,7 +294,7 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
                 <Button
                   variant="ghost"
                   size="sm"
-                  className="gap-1.5 text-xs font-bold tracking-wider text-stone-100 uppercase hover:bg-white/10 hover:text-[#f2d488]"
+                  className="gap-1.5 text-xs font-bold tracking-wider text-stone-100 uppercase hover:bg-white/10 hover:text-[var(--parish-gold-light)]"
                   render={
                     <a
                       href={PARISH_EXTERNAL_LINKS.facebook}
@@ -284,7 +309,7 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
                 <Button
                   variant="ghost"
                   size="sm"
-                  className="gap-1.5 text-xs font-bold tracking-wider text-stone-100 uppercase hover:bg-white/10 hover:text-[#f2d488]"
+                  className="gap-1.5 text-xs font-bold tracking-wider text-stone-100 uppercase hover:bg-white/10 hover:text-[var(--parish-gold-light)]"
                   render={
                     <a
                       href={PARISH_EXTERNAL_LINKS.youtube}
@@ -293,21 +318,21 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
                     />
                   }
                 >
-                  <Video className="size-3.5 text-[#f2d488]" />
+                  <Video className="size-3.5 text-[var(--parish-gold-light)]" />
                   <span>{t("nav.youtube")}</span>
                 </Button>
               </div>
             </div>
 
             {/* Mobile Top Action Row */}
-            <div className="flex w-full items-center justify-between gap-2 lg:hidden">
+            <div className="flex w-full items-center justify-between gap-1 lg:hidden">
               <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
                 <SheetTrigger
                   render={
                     <Button
                       variant="ghost"
                       size="sm"
-                      className="min-h-11 gap-2 px-3 text-xs font-bold tracking-wider text-stone-100 uppercase hover:bg-white/15"
+                      className="min-h-11 gap-1.5 px-2 text-xs font-bold tracking-wider text-stone-100 uppercase hover:bg-white/15"
                     />
                   }
                 >
@@ -315,11 +340,11 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
                   <span>{t("nav.menu")}</span>
                 </SheetTrigger>
                 <SheetContent side="left" className="w-[88vw] max-w-sm p-0">
-                  <SheetHeader className="border-b-2 border-[#c4922b] bg-[#6a1525] text-white">
+                  <SheetHeader className="border-b-2 border-[var(--parish-gold)] bg-[var(--parish-header-bg)] text-stone-100">
                     <div className="flex items-center gap-3 pr-8">
-                      <ParishCrest className="size-11 shrink-0 ring-1 ring-[#e8c56e]/60" />
+                      <ParishCrest className="size-11 shrink-0 ring-1 ring-[var(--parish-gold-light)]/50" />
                       <div>
-                        <SheetTitle className="text-left text-sm font-bold text-[#f2d488]">
+                        <SheetTitle className="text-left text-sm font-bold text-[var(--parish-gold-light)]">
                           {t("parish.title")}
                         </SheetTitle>
                         <SheetDescription className="text-left text-xs text-stone-200">
@@ -524,11 +549,11 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
                 </SheetContent>
               </Sheet>
 
-              <div className="flex items-center gap-1.5">
+              <div className="flex items-center gap-1">
                 <Button
                   variant="ghost"
                   size="sm"
-                  className="min-h-11 px-2.5 text-xs font-semibold text-stone-100 hover:bg-white/15"
+                  className="min-h-11 px-2 text-xs font-semibold text-stone-100 hover:bg-white/15"
                   render={<Link to="/hoi-doan" />}
                 >
                   <Users className="mr-1 size-4" />
@@ -537,7 +562,7 @@ export function ParishHeader({ onOpenSearch }: ParishHeaderProps) {
                 <Button
                   variant="ghost"
                   size="sm"
-                  className="min-h-11 px-2.5 text-xs font-semibold text-[#f2d488] hover:bg-white/15"
+                  className="min-h-11 px-2 text-xs font-semibold text-[var(--parish-gold-light)] hover:bg-white/15"
                   render={<Link to="/ban-nganh" />}
                 >
                   <CalendarClock className="mr-1 size-4" />

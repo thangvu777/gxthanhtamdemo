@@ -4,14 +4,14 @@
     "crestSub": "CARROLLTON, TX",
     "diocese": "GIÁO PHẬN DALLAS",
     "address": "2121 N. Denton Dr, Carrollton, TX 75006",
-    "phone": "(972) 446-3461",
-    "emergency": "(425) 212-7144",
-    "fax": "(972) 446-9551",
+    "phone": "972-446-3461",
+    "emergency": "425-212-7144",
+    "fax": "972-446-9551",
     "email": "info@thanhtamdallas.org",
-    "pastorLabel": "Cha Chánh Xứ",
-    "pastorName": "Cha Anthony Nguyễn Quốc Dũng, C.Ss.R",
+    "pastorLabel": "Cha Chính Xứ",
+    "pastorName": "Anthony Nguyễn Quốc Dũng, C.Ss.R.",
     "scriptureQuote": "“Ngươi sẽ ngự trên ngai uy linh của Người, và sẽ phân chia họ ra”",
-    "scriptureRef": "(Tv 21, 31-46)"
+    "scriptureRef": "(Mt 25, 31-46)"
   },
   "nav": {
     "home": "Trang Nhà",
@@ -43,7 +43,8 @@
     "sacraments": "Các Bí Tích",
     "parishOffice": "Văn Phòng Giáo Xứ",
     "officePhoneLabel": "Điện thoại",
-    "emergencyPhoneLabel": "Khẩn cấp",
+    "emergencyPhoneLabel": "Khẩn Cấp",
+    "faxLabel": "Fax",
     "parishCouncil": "Hội Đồng Giáo Xứ",
     "cacKhoi": "Các Khối",
     "caDoan": "Ca Đoàn",
@@ -63,12 +64,17 @@
     "readMore": "Xem",
     "backHome": "Về Trang Nhà",
     "contactPerson": "Liên hệ",
+    "membersLabel": "Thành Viên",
     "pendingContent": "Nội dung sẽ được cập nhật.",
     "phase2Title": "Giai đoạn 2",
     "phase2Notice": "Hệ thống đăng nhập và chỉnh sửa nội dung sẽ được tích hợp ở giai đoạn tiếp theo.",
     "callNow": "Gọi văn phòng",
     "emailOffice": "Gửi email",
-    "directions": "Chỉ đường"
+    "directions": "Chỉ đường",
+    "openPdf": "Mở mẫu đơn (PDF)",
+    "downloadPdf": "Tải xuống PDF",
+    "showMore": "Xem thêm",
+    "openBulletinPdf": "Mở PDF"
   },
   "contact": {
     "title": "Liên Lạc",
@@ -83,5 +89,13 @@
   },
   "footer": {
     "copyright": "Giáo Xứ Thánh Tâm Chúa Giêsu"
+  },
+  "contributions": {
+    "weeklyTotalLabel": "Tổng số tiền đã đóng góp cho Chương Trình Trả Nợ Ngôi Thánh Đường Mới",
+    "fundProgressTitle": "Quỹ Hoàn Thành Ngôi Thánh Đường",
+    "pledgedFamiliesLabel": "Gia Đình đã hứa dâng cúng $6,000 trả nợ Tân Thánh Đường",
+    "completedFamiliesLabel": "Gia Đình đã Hoàn Thành dâng cúng",
+    "buildingFundHeading": "Danh Sách Đóng Góp Cho Chương Trình Quỹ Xây Dựng Nhà Thờ",
+    "previousWeeksLabel": "Các tuần trước"
   }
 }
